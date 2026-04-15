@@ -1,0 +1,1 @@
+# ProgramacaoAssisidaPorAI_aula07.
